@@ -1,0 +1,5 @@
+# Copy to consumer project as .npmrc (do not commit tokens)
+# GitHub Packages — private install
+
+@YOUR_GITHUB_USER:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}

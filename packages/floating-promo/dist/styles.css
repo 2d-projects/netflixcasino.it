@@ -1,0 +1,31 @@
+@keyframes fp-cta-scale-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.fp-cta-pulse {
+  transform: translateZ(0);
+  animation: fp-cta-scale-pulse 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fp-cta-pulse {
+    animation: none;
+  }
+}
+
+.fp-root {
+  --fp-primary: #da291c;
+  --fp-primary-mid: #c42419;
+  --fp-primary-dark: #9a1610;
+  --fp-primary-light: #fcedeb;
+  --fp-accent: #ffe08a;
+  --fp-border-start: #ff6b63;
+  --fp-text-on-primary: #ffffff;
+  --fp-timer-text: #1a1a1a;
+}
