@@ -42,9 +42,10 @@ const siteData = {
     "Confronta LeoVegas, Snai, StarCasinò e altri operatori ADM. Slot Netflix licenziate, bonus verificati e pagamenti PostePay da 10€.",
   ogImageAlt:
     "Netflix Casino Italia — hub confronto casinò ADM con slot Narcos e Squid Game",
-  heroTitle: "IL CASINÒ ONLINE CHE CAMBIA LE REGOLE",
-  heroTitleLine1: "IL CASINÒ ONLINE",
-  heroTitleAccent: "CHE CAMBIA LE REGOLE",
+  heroTitle:
+    "Netflix Casino Italia — casinò online ufficiale Netflix, bonus e slot ADM",
+  heroTitleLine1: "Netflix Casino Italia",
+  heroTitleAccent: "Casinò online ufficiale, bonus e slot Netflix",
   heroDescription:
     "Approfitta dei bonus di benvenuto e delle promozioni pensate per te. Confronta operatori ADM con PostePay, PayPal e slot Netflix licenziate.",
   heroBonusHighlight: "100% fino a 500€ + 200 giri gratis",
